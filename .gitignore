@@ -2,3 +2,4 @@ ignoredFile.c
 *.ign
 testign.c
 
+ test.c
