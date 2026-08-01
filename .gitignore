@@ -1,1 +1,4 @@
 ignoredFile.c
+*.ign
+testign.c
+
